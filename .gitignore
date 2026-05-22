@@ -4,3 +4,4 @@
 *.dll
 *.vcxproj.user
 lib/**/*.*
+build-*/**/*.*
